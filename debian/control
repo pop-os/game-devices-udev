@@ -1,0 +1,16 @@
+Source: game-devices-udev
+Section: misc
+Priority: optional
+Maintainer: Michael Murphy <michael@mmurphy.dev>
+Build-Depends: debhelper (>= 12), debhelper-compat (= 12)
+Standards-Version: 4.6.2
+Homepage: https://codeberg.org/fabiscafe/game-devices-udev
+Vcs-Browser: https://codeberg.org/fabiscafe/game-devices-udev
+Vcs-Git: https://codeberg.org/fabiscafe/game-devices-udev
+
+Package: game-devices-udev
+Architecture: all
+Section: misc
+Depends: steam-devices
+Description: udev rules for game devices
+ Contains udev rules to make supported controllers available with user-grade permissions

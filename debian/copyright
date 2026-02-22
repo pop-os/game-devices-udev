@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: game-devices-udev
+Source: https://codeberg.org/fabiscafe/game-devices-udev/
+
+Files: *
+Copyright: Fabian Bornschein <fabiscafe@mailbox.org>
+License: MIT

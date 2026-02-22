@@ -1,0 +1,11 @@
+game-devices-udev (1.1-1pop0) noble; urgency=medium
+
+  * Update
+
+ -- Michael Murphy <michael@mmurphy.dev>  Thu, 17 Dec 2026 09:37:19 +0100
+
+game-devices-udev (0.25-1pop0) jammy; urgency=medium
+
+  * Initial packaging
+
+ -- Michael Murphy <michael@mmurphy.dev>  Sun, 22 Feb 2026 06:56:21 +0100

@@ -1,0 +1,8 @@
+debian/*
+!debian/changelog
+!debian/control
+!debian/copyright
+!debian/install
+!debian/rules
+!debian/source
+!debian/game-devices-udev.conf
