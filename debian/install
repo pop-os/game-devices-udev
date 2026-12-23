@@ -1,5 +1,5 @@
 debian/game-devices-udev.conf                     lib/modules-load.d/
-51-these-are-not-joysticks.rules                  lib/udev/rules.d/
+61-these-are-not-joysticks.rules                  lib/udev/rules.d/
 src/alpha_imaging_technology_co-gdu.rules         lib/udev/rules/71-alpha_imaging_technology_co-gdu.rules
 src/uinput-dev-early-creation.rules               lib/udev/rules/71-uinput-dev-early-creation.rules
 src/nvidia-gdu.rules                              lib/udev/rules/71-nvidia-gdu.rules
